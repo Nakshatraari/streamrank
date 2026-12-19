@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+.env
+streamrank.zip
+artifacts/*.pt
+artifacts/*.npy
+artifacts/*.csv
+artifacts/catalog.json
+artifacts/train.log
+artifacts/deployment.json
+notebooks/.ipynb_checkpoints/
+.hf-space-stage/
