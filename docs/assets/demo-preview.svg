@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="762" viewBox="0 0 980 762" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="980" height="762" rx="16" fill="#0f1222"/>
+<text x="24" y="42" fill="#ffffff" font-size="26" font-weight="700">StreamRank</text>
+<text x="24" y="64" fill="#a7adc2" font-size="13">Two-tower retrieval · DIN ranking · streaming features · live latency</text>
+<rect x="760" y="22" width="196" height="34" rx="9" fill="#1d2138"/><text x="858" y="44" fill="#dfe3f0" font-size="13" text-anchor="middle">User 7 · Get feed</text>
+<text x="24" y="96" fill="#a7adc2" font-size="11">DEMO PREVIEW — rendered from a live GET /recommend/7 response (warmed server). The deployed UI is interactive: Like / Watch / Skip update the feed in real time.</text>
+<rect x="24" y="112" width="932" height="144" rx="12" fill="#151833" stroke="#262b45"/>
+<text x="40" y="136" fill="#ffffff" font-size="14" font-weight="700">Request latency</text>
+<rect x="176" y="120" width="130" height="20" rx="10" fill="#6c5ce733"/><text x="241" y="134" fill="#bdb2ff" font-size="11" text-anchor="middle">A/B: treatment</text>
+<text x="320" y="136" fill="#dfe3f0" font-size="13">29.821 ms total</text>
+<text x="40" y="170" fill="#a7adc2" font-size="12">feature_fetch</text>
+<rect x="230" y="158" width="5.2" height="9" rx="4" fill="#6c5ce7"/>
+<text x="245.2" y="170" fill="#dfe3f0" font-size="12">0.106 ms</text>
+<text x="40" y="192" fill="#a7adc2" font-size="12">candidate_generation</text>
+<rect x="230" y="180" width="246.4" height="9" rx="4" fill="#6c5ce7"/>
+<text x="486.4" y="192" fill="#dfe3f0" font-size="12">9.426 ms</text>
+<text x="40" y="214" fill="#a7adc2" font-size="12">ranking</text>
+<rect x="230" y="202" width="520.0" height="9" rx="4" fill="#6c5ce7"/>
+<text x="760.0" y="214" fill="#dfe3f0" font-size="12">19.893 ms</text>
+<text x="40" y="236" fill="#a7adc2" font-size="12">reranking</text>
+<rect x="230" y="224" width="5.7" height="9" rx="4" fill="#6c5ce7"/>
+<text x="245.7" y="236" fill="#dfe3f0" font-size="12">0.219 ms</text>
+<text x="40" y="258" fill="#a7adc2" font-size="12">explanations_logging</text>
+<rect x="230" y="246" width="5.2" height="9" rx="4" fill="#6c5ce7"/>
+<text x="245.2" y="258" fill="#dfe3f0" font-size="12">0.136 ms</text>
+<rect x="24" y="312" width="308" height="150" rx="12" fill="#151833" stroke="#262b45"/>
+<text x="38" y="338" fill="#ffffff" font-size="14" font-weight="700">Horror Title 1999</text>
+<rect x="38" y="348" width="86" height="18" rx="9" fill="#6c5ce733"/><text x="81" y="361" fill="#bdb2ff" font-size="10" text-anchor="middle">ann_retrieval</text>
+<text x="132" y="361" fill="#a7adc2" font-size="11">Horror · score 1.1416</text>
+<text x="38" y="386" fill="#dfe3f0" font-size="11">Similar to &#x27;Drama Title 1384&#x27; you engaged</text>
+<text x="38" y="401" fill="#dfe3f0" font-size="11">with (similarity 0.97); genres: Horror</text>
+<rect x="38" y="428" width="86" height="22" rx="7" fill="#6c5ce7"/><text x="81" y="443" fill="#ffffff" font-size="11" text-anchor="middle">Like</text>
+<rect x="132" y="428" width="86" height="22" rx="7" fill="#262b45"/><text x="175" y="443" fill="#ffffff" font-size="11" text-anchor="middle">Watch</text>
+<rect x="226" y="428" width="86" height="22" rx="7" fill="#262b45"/><text x="269" y="443" fill="#ffffff" font-size="11" text-anchor="middle">Skip</text>
+<rect x="346" y="312" width="308" height="150" rx="12" fill="#151833" stroke="#262b45"/>
+<text x="360" y="338" fill="#ffffff" font-size="14" font-weight="700">Action Title 932</text>
+<rect x="360" y="348" width="86" height="18" rx="9" fill="#6c5ce733"/><text x="403" y="361" fill="#bdb2ff" font-size="10" text-anchor="middle">ann_retrieval</text>
+<text x="454" y="361" fill="#a7adc2" font-size="11">Action · score 1.0979</text>
+<text x="360" y="386" fill="#dfe3f0" font-size="11">Similar to &#x27;Action Title 3444&#x27; you engaged</text>
+<text x="360" y="401" fill="#dfe3f0" font-size="11">with (similarity 0.99); genres: Action</text>
+<rect x="360" y="428" width="86" height="22" rx="7" fill="#6c5ce7"/><text x="403" y="443" fill="#ffffff" font-size="11" text-anchor="middle">Like</text>
+<rect x="454" y="428" width="86" height="22" rx="7" fill="#262b45"/><text x="497" y="443" fill="#ffffff" font-size="11" text-anchor="middle">Watch</text>
+<rect x="548" y="428" width="86" height="22" rx="7" fill="#262b45"/><text x="591" y="443" fill="#ffffff" font-size="11" text-anchor="middle">Skip</text>
+<rect x="668" y="312" width="308" height="150" rx="12" fill="#151833" stroke="#262b45"/>
+<text x="682" y="338" fill="#ffffff" font-size="14" font-weight="700">Action Title 1017</text>
+<rect x="682" y="348" width="86" height="18" rx="9" fill="#6c5ce733"/><text x="725" y="361" fill="#bdb2ff" font-size="10" text-anchor="middle">ann_retrieval</text>
+<text x="776" y="361" fill="#a7adc2" font-size="11">Action · Sci-Fi · Horror · score 0.9009</text>
+<text x="682" y="386" fill="#dfe3f0" font-size="11">Similar to &#x27;Horror Title 1242&#x27; you engaged</text>
+<text x="682" y="401" fill="#dfe3f0" font-size="11">with (similarity 0.96); genres: Action, Sci-</text>
+<text x="682" y="416" fill="#dfe3f0" font-size="11">Fi, Horror</text>
+<rect x="682" y="428" width="86" height="22" rx="7" fill="#6c5ce7"/><text x="725" y="443" fill="#ffffff" font-size="11" text-anchor="middle">Like</text>
+<rect x="776" y="428" width="86" height="22" rx="7" fill="#262b45"/><text x="819" y="443" fill="#ffffff" font-size="11" text-anchor="middle">Watch</text>
+<rect x="870" y="428" width="86" height="22" rx="7" fill="#262b45"/><text x="913" y="443" fill="#ffffff" font-size="11" text-anchor="middle">Skip</text>
+<rect x="24" y="476" width="308" height="150" rx="12" fill="#151833" stroke="#262b45"/>
+<text x="38" y="502" fill="#ffffff" font-size="14" font-weight="700">Documentary Title 2206</text>
+<rect x="38" y="512" width="86" height="18" rx="9" fill="#6c5ce733"/><text x="81" y="525" fill="#bdb2ff" font-size="10" text-anchor="middle">ann_retrieval</text>
+<text x="132" y="525" fill="#a7adc2" font-size="11">Documentary · score 0.8118</text>
+<text x="38" y="550" fill="#dfe3f0" font-size="11">Similar to &#x27;Action Title 3444&#x27; you engaged</text>
+<text x="38" y="565" fill="#dfe3f0" font-size="11">with (similarity 0.91); genres: Documentary</text>
+<rect x="38" y="592" width="86" height="22" rx="7" fill="#6c5ce7"/><text x="81" y="607" fill="#ffffff" font-size="11" text-anchor="middle">Like</text>
+<rect x="132" y="592" width="86" height="22" rx="7" fill="#262b45"/><text x="175" y="607" fill="#ffffff" font-size="11" text-anchor="middle">Watch</text>
+<rect x="226" y="592" width="86" height="22" rx="7" fill="#262b45"/><text x="269" y="607" fill="#ffffff" font-size="11" text-anchor="middle">Skip</text>
+<rect x="346" y="476" width="308" height="150" rx="12" fill="#151833" stroke="#262b45"/>
+<text x="360" y="502" fill="#ffffff" font-size="14" font-weight="700">Action Title 818</text>
+<rect x="360" y="512" width="86" height="18" rx="9" fill="#6c5ce733"/><text x="403" y="525" fill="#bdb2ff" font-size="10" text-anchor="middle">ann_retrieval</text>
+<text x="454" y="525" fill="#a7adc2" font-size="11">Action · Horror · Crime · score 0.8548</text>
+<text x="360" y="550" fill="#dfe3f0" font-size="11">Similar to &#x27;Horror Title 1242&#x27; you engaged</text>
+<text x="360" y="565" fill="#dfe3f0" font-size="11">with (similarity 0.96); genres: Action,</text>
+<text x="360" y="580" fill="#dfe3f0" font-size="11">Horror, Crime</text>
+<rect x="360" y="592" width="86" height="22" rx="7" fill="#6c5ce7"/><text x="403" y="607" fill="#ffffff" font-size="11" text-anchor="middle">Like</text>
+<rect x="454" y="592" width="86" height="22" rx="7" fill="#262b45"/><text x="497" y="607" fill="#ffffff" font-size="11" text-anchor="middle">Watch</text>
+<rect x="548" y="592" width="86" height="22" rx="7" fill="#262b45"/><text x="591" y="607" fill="#ffffff" font-size="11" text-anchor="middle">Skip</text>
+<rect x="668" y="476" width="308" height="150" rx="12" fill="#151833" stroke="#262b45"/>
+<text x="682" y="502" fill="#ffffff" font-size="14" font-weight="700">Action Title 702</text>
+<rect x="682" y="512" width="86" height="18" rx="9" fill="#6c5ce733"/><text x="725" y="525" fill="#bdb2ff" font-size="10" text-anchor="middle">ann_retrieval</text>
+<text x="776" y="525" fill="#a7adc2" font-size="11">Action · score 0.9521</text>
+<text x="682" y="550" fill="#dfe3f0" font-size="11">Similar to &#x27;Action Title 3444&#x27; you engaged</text>
+<text x="682" y="565" fill="#dfe3f0" font-size="11">with (similarity 0.98); genres: Action</text>
+<rect x="682" y="592" width="86" height="22" rx="7" fill="#6c5ce7"/><text x="725" y="607" fill="#ffffff" font-size="11" text-anchor="middle">Like</text>
+<rect x="776" y="592" width="86" height="22" rx="7" fill="#262b45"/><text x="819" y="607" fill="#ffffff" font-size="11" text-anchor="middle">Watch</text>
+<rect x="870" y="592" width="86" height="22" rx="7" fill="#262b45"/><text x="913" y="607" fill="#ffffff" font-size="11" text-anchor="middle">Skip</text>
+<rect x="24" y="644" width="932" height="94" rx="12" fill="#151833" stroke="#262b45"/>
+<text x="40" y="670" fill="#ffffff" font-size="14" font-weight="700">System metrics</text>
+<text x="40" y="694" fill="#a7adc2" font-size="12">Requests served:</text><text x="340" y="694" fill="#ffffff" font-size="12" font-weight="700">7</text>
+<text x="510" y="694" fill="#a7adc2" font-size="12">Events processed:</text><text x="810" y="694" fill="#ffffff" font-size="12" font-weight="700">63,000</text>
+<text x="40" y="712" fill="#a7adc2" font-size="12">Impressions logged (with propensities):</text><text x="340" y="712" fill="#ffffff" font-size="12" font-weight="700">69</text>
+<text x="510" y="712" fill="#a7adc2" font-size="12">Total latency p50 / p99:</text><text x="810" y="712" fill="#ffffff" font-size="12" font-weight="700">16.721 / 161.971 ms</text>
+<text x="40" y="730" fill="#a7adc2" font-size="12">Trending item IDs:</text><text x="340" y="730" fill="#ffffff" font-size="12" font-weight="700">2604, 1461, 289, 100, 3156</text>
+</svg>
