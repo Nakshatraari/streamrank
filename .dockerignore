@@ -1,0 +1,12 @@
+.git
+.venv
+.pytest_cache
+__pycache__
+*.pyc
+streamrank.zip
+artifacts/*.pt
+artifacts/*.npy
+artifacts/*.csv
+artifacts/catalog.json
+artifacts/train.log
+notebooks
