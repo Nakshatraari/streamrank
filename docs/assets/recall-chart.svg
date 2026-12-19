@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="760" height="300" rx="14" fill="#0f1222"/>
+<text x="24" y="34" fill="#ffffff" font-size="17" font-weight="700">Recall@100 — time-based split (no leakage)</text>
+<text x="24" y="52" fill="#a7adc2" font-size="12">Synthetic catalog: 2,000 users · 5,000 items · 90,000 interactions · 1,999 test users</text>
+<text x="24" y="85.0" fill="#dfe3f0" font-size="13">Popularity baseline</text>
+<rect x="230" y="64" width="460" height="34" rx="7" fill="#1d2138"/>
+<rect x="230" y="64" width="148.0" height="34" rx="7" fill="#8b93a7"/>
+<text x="388.0" y="85.0" fill="#ffffff" font-size="13" font-weight="700">0.055</text>
+<text x="24" y="137.0" fill="#dfe3f0" font-size="13">Item-item cosine</text>
+<rect x="230" y="116" width="460" height="34" rx="7" fill="#1d2138"/>
+<rect x="230" y="116" width="307.5" height="34" rx="7" fill="#7b8cde"/>
+<text x="547.5" y="137.0" fill="#ffffff" font-size="13" font-weight="700">0.114</text>
+<text x="24" y="189.0" fill="#dfe3f0" font-size="13">Two-tower retrieval</text>
+<rect x="230" y="168" width="460" height="34" rx="7" fill="#1d2138"/>
+<rect x="230" y="168" width="417.8" height="34" rx="7" fill="#6c5ce7"/>
+<text x="657.8" y="189.0" fill="#ffffff" font-size="13" font-weight="700">0.154</text>
+<text x="24" y="241.0" fill="#dfe3f0" font-size="13">Full pipeline — treatment</text>
+<rect x="230" y="220" width="460" height="34" rx="7" fill="#1d2138"/>
+<rect x="230" y="220" width="406.3" height="34" rx="7" fill="#00b894"/>
+<text x="646.3" y="241.0" fill="#ffffff" font-size="13" font-weight="700">0.150</text>
+<text x="24" y="286" fill="#a7adc2" font-size="11">Two-tower beats item-item by +36% and popularity by 2.8×. Treatment trades a little recall for +16% catalog coverage (0.574 vs 0.494).</text>
+</svg>
