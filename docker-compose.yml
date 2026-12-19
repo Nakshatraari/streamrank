@@ -1,0 +1,18 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - STREAMRANK_WARMUP=1
+      # The online feature store runs in-memory by default; Redis is
+      # provisioned here as the production swap-in for shared online
+      # features across API replicas (same get/apply-event interface).
+      - STREAMRANK_REDIS_URL=redis://redis:6379/0
+    depends_on:
+      - redis
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
