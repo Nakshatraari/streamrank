@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: streamrank
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    branch: main
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: STREAMRANK_WARMUP
+        value: "1"
+      - key: PYTHONUNBUFFERED
+        value: "1"
